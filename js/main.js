@@ -32,9 +32,10 @@ ERAS.forEach((era) => {
 // ---------- 2. Set up the map ----------
 const map = L.map("map", { scrollWheelZoom: false, zoomControl: true }).setView([36, -83], 4);
 
-L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png", {
-  attribution: '&copy; OpenStreetMap contributors &copy; CARTO',
-  maxZoom: 10,
+// Free light-gray base map (no API key needed)
+L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
+  attribution: "Tiles &copy; Esri",
+  maxZoom: 16,
 }).addTo(map);
 
 const markerLayer = L.layerGroup().addTo(map);
