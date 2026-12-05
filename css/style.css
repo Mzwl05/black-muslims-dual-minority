@@ -92,7 +92,25 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.15; }
 }
 .card blockquote footer { font-family: var(--sans); font-style: normal; font-size: 0.8rem; color: var(--muted); margin-top: 6px; }
 
-.draft { background: #fff3c4; }  /* highlights anything still marked DRAFT */
+.draft { background: #fff3c4; }
+
+.card-image { margin: 0 0 16px; }
+.card-image img {
+  width: 100%;
+  max-height: 340px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  background: #efe8da;
+}
+.card-image figcaption { font-size: 0.8rem; color: var(--muted); margin-top: 6px; line-height: 1.45; }
+.card-image figcaption a { color: var(--muted); }
+
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 16px 0 4px; }
+.stat { background: #f1ebde; border-radius: 8px; padding: 12px; }
+.stat-value { display: block; font-family: var(--serif); font-size: 2rem; font-weight: 700; color: var(--religion); line-height: 1; }
+.stat-label { display: block; font-size: 0.8rem; color: var(--muted); margin-top: 6px; line-height: 1.35; }  /* highlights anything still marked DRAFT */
 
 /* ---------- Pinned map + balance panel ---------- */
 .sticky-panel { position: relative; }
