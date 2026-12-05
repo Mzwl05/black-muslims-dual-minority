@@ -32,23 +32,45 @@
 
     <aside class="sticky-panel">
       <div class="panel-inner">
-        <div id="map" class="map" aria-label="Map of where the community's center was in this era"></div>
+        <div id="map" class="map" aria-label="Map of documented places and movements in this era"></div>
+
+        <div class="map-legend">
+          <span><i class="lg-dot current"></i>This era</span>
+          <span><i class="lg-dot past"></i>Earlier eras</span>
+          <span><i class="lg-line"></i>Documented movement</span>
+          <span class="lg-hint">Click a dot for the evidence</span>
+        </div>
 
         <div class="balance">
-          <div class="balance-labels">
-            <span>Race</span>
+          <div class="balance-head">
+            <span class="race">&larr; Race</span>
             <span id="era-label" class="era-label"></span>
-            <span>Religion</span>
+            <span class="religion">Religion &rarr;</span>
           </div>
-          <div class="balance-track" role="img" aria-label="Balance between racial and religious identity">
-            <div class="balance-fill" id="balance-fill"></div>
-            <div class="balance-marker" id="balance-marker"></div>
+          <div class="tracks">
+            <div class="gap-band" id="gap-band"></div>
+            <div class="bar-row">
+              <span class="bar-label"><i class="dot self"></i>How they presented themselves</span>
+              <div class="balance-track"><div class="balance-marker self" id="marker-self"></div></div>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label"><i class="dot outside"></i>How outsiders treated them</span>
+              <div class="balance-track"><div class="balance-marker outside" id="marker-outside"></div></div>
+            </div>
           </div>
-          <p class="balance-note" id="balance-note"></p>
+          <p class="balance-gap" id="balance-gap"></p>
+          <p class="balance-disclaimer">Bar positions are my interpretation of the sources on each card, not measurements.</p>
         </div>
       </div>
     </aside>
   </main>
+
+  <!-- METHOD: how to read the map and bars -->
+  <section class="method" id="method">
+    <h2>How to read this site</h2>
+    <p><strong>The bars.</strong> For each era, the top bar shows which identity the community put forward, race or religion. The bottom bar shows how outsiders, such as slaveholders, writers, the FBI or political opponents, treated them. The shaded gap between the two is the argument: when the bars split, the community was being pulled in two directions at once. Each card explains, with sources, why I placed the bars where I did.</p>
+    <p><strong>The map.</strong> I considered showing population density, but there are no reliable counts of Black Muslims by place for most of this history, and even today Pew reports only that Black Muslims are more likely than Black Christians to live in the Northeast. So instead of inventing numbers, the map shows places and movements that the sources document. Earlier eras stay on the map as gray dots, so the trail builds as you scroll.</p>
+  </section>
 
   <!-- COURSE CONNECTIONS: ties the project to the class's themes (rubric) -->
   <section class="connections" id="connections">
@@ -63,10 +85,13 @@
       <li>Alryyes, Ala, ed. <em>A Muslim American Slave: The Life of Omar Ibn Said</em>. Madison: University of Wisconsin Press, 2011.</li>
       <li>Curtis, Edward E., IV. <em>Muslims in America: A Short History</em>. New York: Oxford University Press, 2009.</li>
       <li>Georgia Writers' Project, Savannah Unit. <em>Drums and Shadows: Survival Studies among the Georgia Coastal Negroes</em>. Athens: University of Georgia Press, 1940.</li>
+      <li>Hepworth, Jonathan. &ldquo;Islam and Muslims in Georgia.&rdquo; <em>New Georgia Encyclopedia</em>, October 24, 2024.</li>
+      <li>Library of Congress. &ldquo;About This Collection.&rdquo; Omar Ibn Said Collection. https://www.loc.gov/collections/omar-ibn-said-collection/.</li>
       <li>Malcolm X. &ldquo;The Ballot or the Bullet.&rdquo; Speech, Detroit, April 12, 1964. In <em>Say It Loud: Great Speeches on Civil Rights and African American Identity</em>, edited by Catherine Ellis and Stephen Smith, 1&ndash;18. New York: The New Press, 2010.</li>
       <li>Mohamed, Besheer, and Jeff Diamant. &ldquo;Black Muslims Account for a Fifth of All U.S. Muslims, and About Half Are Converts to Islam.&rdquo; Pew Research Center, January 17, 2019.</li>
       <li>Rhude, Kristofer. &ldquo;African American Muslims.&rdquo; Religious Literacy Project, Harvard Divinity School, 2018.</li>
       <li>Said, Omar ibn. <em>The Life of Omar ibn Said</em>. Manuscript, 1831. Library of Congress.</li>
+      <li>Sharma, Ahmed, and Isiah Carey. &ldquo;How Muhammad Ali, African American Muslims Established Houston&rsquo;s Most Historic Mosque.&rdquo; FOX 26 Houston, February 11, 2022.</li>
     </ol>
     <p class="cite">Images are public domain or openly licensed; each card's caption links to its source on Wikimedia Commons.</p>
   </section>

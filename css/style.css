@@ -92,7 +92,7 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.15; }
 }
 .card blockquote footer { font-family: var(--sans); font-style: normal; font-size: 0.8rem; color: var(--muted); margin-top: 6px; }
 
-.draft { background: #fff3c4; }
+
 
 .card-image { margin: 0 0 16px; }
 .card-image img {
@@ -114,52 +114,117 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.15; }
 
 /* ---------- Pinned map + balance panel ---------- */
 .sticky-panel { position: relative; }
-.panel-inner { position: sticky; top: 6vh; padding-top: 10vh; }
+.panel-inner { position: sticky; top: 3vh; padding-top: 6vh; }
 
 .map {
-  height: 52vh;
+  height: 44vh;
   border-radius: 10px;
   border: 1px solid var(--line);
 }
 
-.balance { margin-top: 20px; }
-.balance-labels {
+.map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  font-size: 0.75rem;
+  color: var(--muted);
+  margin-top: 8px;
+}
+.map-legend span { display: inline-flex; align-items: center; gap: 5px; }
+.lg-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; border: 1px solid var(--ink); }
+.lg-dot.current { background: var(--race); }
+.lg-dot.past { background: #c9c1b3; border-color: #8f877b; }
+.lg-line { display: inline-block; width: 18px; border-top: 2px dashed var(--race); }
+.lg-hint { font-style: italic; }
+
+.balance { margin-top: 16px; }
+.balance-head {
   display: flex;
   justify-content: space-between;
   font-weight: 600;
-  font-size: 0.85rem;
+  font-size: 0.8rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
 }
-.balance-labels span:first-child { color: var(--race); }
-.balance-labels span:last-child { color: var(--religion); }
+.balance-head .race { color: var(--race); }
+.balance-head .religion { color: var(--religion); }
 .era-label { color: var(--muted); text-transform: none; letter-spacing: 0; font-weight: 500; }
 
+.tracks { position: relative; margin-top: 8px; }
+.bar-row { margin-bottom: 10px; }
+.bar-label { display: flex; align-items: center; gap: 6px; font-size: 0.78rem; color: var(--muted); margin-bottom: 4px; }
 .balance-track {
   position: relative;
-  height: 14px;
-  border-radius: 7px;
-  background: var(--religion);
-  margin: 8px 0 10px;
-  overflow: visible;
-}
-.balance-fill {
-  position: absolute;
-  inset: 0 auto 0 0;
-  background: var(--race);
-  border-radius: 7px 0 0 7px;
-  transition: width 0.6s ease;
+  height: 10px;
+  border-radius: 5px;
+  background: linear-gradient(90deg, var(--race), #d8cfc0 50%, var(--religion));
 }
 .balance-marker {
   position: absolute;
-  top: -5px;
-  width: 4px;
-  height: 24px;
-  background: var(--ink);
-  border-radius: 2px;
-  transition: left 0.6s ease;
+  top: 50%;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 1.5px var(--ink);
+  transform: translate(-50%, -50%);
+  transition: left 0.7s ease;
+  z-index: 2;
 }
-.balance-note { font-size: 0.92rem; color: var(--muted); min-height: 3em; }
+.gap-band {
+  position: absolute;
+  top: 18px;
+  bottom: 0;
+  background: rgba(31, 27, 22, 0.08);
+  border-left: 1px dashed rgba(31, 27, 22, 0.35);
+  border-right: 1px dashed rgba(31, 27, 22, 0.35);
+  transition: left 0.7s ease, width 0.7s ease;
+  pointer-events: none;
+}
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.dot.self, .balance-marker.self { background: #1f1b16; }
+.dot.outside, .balance-marker.outside { background: #e3a33b; }
+.balance-gap { font-size: 0.9rem; color: var(--ink); margin: 6px 0 4px; min-height: 2.8em; }
+.balance-disclaimer { font-size: 0.75rem; color: var(--muted); font-style: italic; margin: 0; }
+
+/* Map labels and popups */
+.place-label {
+  background: rgba(255, 253, 248, 0.92);
+  border: 1px solid var(--line);
+  box-shadow: none;
+  font-size: 0.72rem;
+  padding: 2px 6px;
+}
+.region-label { background: transparent; border: none; box-shadow: none; color: var(--religion); font-weight: 600; font-size: 0.75rem; }
+.region-label::before { display: none; }
+.popup-cite { color: var(--muted); font-size: 0.75rem; }
+.arrow-tri {
+  width: 14px;
+  height: 14px;
+  background: var(--race);
+  clip-path: polygon(0 0, 100% 50%, 0 100%, 25% 50%);
+}
+.route { animation: march 1.2s linear infinite; }
+@keyframes march { to { stroke-dashoffset: -24; } }
+.current-dot { animation: pulse 2s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+@keyframes pulse { 0%, 100% { stroke-width: 1.5; } 50% { stroke-width: 5; stroke-opacity: 0.4; } }
+
+/* Reading box inside each card */
+.reading {
+  margin-top: 18px;
+  padding: 14px 16px;
+  border-top: 1px solid var(--line);
+  background: #faf6ee;
+  border-radius: 0 0 8px 8px;
+  font-size: 0.9rem;
+}
+.reading h4 { margin: 0 0 8px; font-family: var(--serif); font-size: 1rem; }
+.reading p { margin: 0 0 8px; }
+.reading .dot { margin-right: 6px; vertical-align: middle; }
+.gap-text { font-style: italic; color: var(--muted); }
+
+.method { max-width: 900px; margin: 0 auto; padding: 40px 24px 0; }
+.method h2 { font-size: 2rem; }
 
 /* ---------- Connections, sources, footer ---------- */
 .connections, .sources {
@@ -203,6 +268,9 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.15; }
     padding-bottom: 10px;
   }
   .panel-inner { position: static; padding-top: 10px; }
-  .map { height: 30vh; }
+  .map { height: 26vh; }
+  .map-legend, .balance-disclaimer, .balance-gap { display: none; }
+  .place-label, .region-label { display: none; } /* tap a dot to see its name and evidence */
+  .bar-row { margin-bottom: 4px; }
   .card { margin-bottom: 40vh; }
 }
