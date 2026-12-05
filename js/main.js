@@ -18,11 +18,26 @@ ERAS.forEach((era) => {
     ? `<blockquote>${markDrafts(era.quote.text)}<footer>${era.quote.source}</footer></blockquote>`
     : "";
 
+  const image = era.image
+    ? `<figure class="card-image">
+         <img src="${era.image.src}" alt="${era.image.alt}" loading="lazy" />
+         <figcaption>${era.image.caption} <a href="${era.image.link}" target="_blank" rel="noopener">${era.image.credit}</a></figcaption>
+       </figure>`
+    : "";
+
+  const stats = era.stats
+    ? `<div class="stats">${era.stats
+        .map((s) => `<div class="stat"><span class="stat-value">${s.value}</span><span class="stat-label">${s.label}</span></div>`)
+        .join("")}</div><p class="cite">${era.statsSource}</p>`
+    : "";
+
   card.innerHTML = `
     <div class="years">${era.years}</div>
     <h3>${era.title}</h3>
     <p class="region">${era.region}</p>
+    ${image}
     <p>${era.summary}</p>
+    ${stats}
     ${quote}
     <p class="cite">(${era.citation})</p>
   `;

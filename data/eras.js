@@ -19,6 +19,13 @@ const ERAS = [
     religion: 70,
     sliderNote:
       "DRAFT: Identity was still rooted in faith and homeland; 'Black' as a single racial category was something slavery imposed on them.",
+    image: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/1771_Bonne_Map_of_the_Guinea_Coast_of_West_Africa_and_the_Cape_Verde_Islands_-_Geographicus_-_Guinea-bonne-1771.jpg/960px-1771_Bonne_Map_of_the_Guinea_Coast_of_West_Africa_and_the_Cape_Verde_Islands_-_Geographicus_-_Guinea-bonne-1771.jpg",
+      alt: "Hand-colored 1771 French map of the West African coast",
+      caption: "Rigobert Bonne's 1771 map of the West African coast, including Senegambia, where Omar ibn Said was born.",
+      credit: "Rigobert Bonne, 1771. Public domain, via Wikimedia Commons",
+      link: "https://commons.wikimedia.org/wiki/File:1771_Bonne_Map_of_the_Guinea_Coast_of_West_Africa_and_the_Cape_Verde_Islands_-_Geographicus_-_Guinea-bonne-1771.jpg",
+    },
     mapPoints: ["charleston", "sapelo"],
   },
   {
@@ -30,13 +37,20 @@ const ERAS = [
       "Omar ibn Said, a West African scholar, arrived in Charleston around 1807 and wrote his autobiography in Arabic in 1831 while still enslaved. On Sapelo Island, Bilali Muhammad wrote a manuscript drawn from West African Islamic law. Most enslaved Muslims had to hide their faith, but on the isolated Georgia and South Carolina coast some kept practicing openly.",
     citation: "Said 1831; Curtis 2009, chap. 1; Rhude 2018",
     quote: {
-      text: "DRAFT: Add a short excerpt from Omar ibn Said's autobiography here.",
-      source: "Omar ibn Said, The Life of Omar ibn Said (1831)",
+      text: "Before I came to the Christian country, my religion was/is the religion of Mohammad.",
+      source: "Omar ibn Said, The Life of Omar ibn Said (1831), trans. Ala Alryyes (2011), 67. The translator's \u201cwas/is\u201d reflects an ambiguity in Omar's Arabic.",
     },
     race: 40,
     religion: 60,
     sliderNote:
       "DRAFT: Faith was kept alive, often in secret, while slaveholders stripped Islamic names and pushed conversion.",
+    image: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Surat_al_Mulk_bu_Omar_bin_Said_%281770-1864%29.jpg/960px-Surat_al_Mulk_bu_Omar_bin_Said_%281770-1864%29.jpg",
+      alt: "Page of Arabic handwriting by Omar ibn Said",
+      caption: "Surat al-Mulk, a chapter of the Qur'an, written out in Arabic by Omar ibn Said while enslaved in North Carolina.",
+      credit: "Omar ibn Said, before 1864. Public domain, via Wikimedia Commons",
+      link: "https://commons.wikimedia.org/wiki/File:Surat_al_Mulk_bu_Omar_bin_Said_(1770-1864).jpg",
+    },
     mapPoints: ["charleston", "sapelo"],
   },
   {
@@ -46,14 +60,21 @@ const ERAS = [
     region: "Georgia Sea Islands",
     summary:
       "After emancipation, open Muslim practice faded. But in the 1930s, WPA interviewers found that Bilali Muhammad's descendants still remembered his daily prayers.",
-    citation: "Curtis 2009, chap. 1",
+    citation: "Curtis 2009, chap. 1; Georgia Writers' Project 1940",
     quote: {
-      text: "DRAFT: Add a short line from the 1930s WPA interviews with Bilali's descendants.",
-      source: "WPA interviews, quoted in Curtis 2009",
+      text: "Belali he pull bead an he say, \u2018Belambi, Hakabara, Mahamadu.\u2019 Phoebe she say, \u2018Ameen, Ameen.\u2019",
+      source: "Katie Brown, Bilali's great-granddaughter, interviewed on Sapelo Island in the 1930s. Georgia Writers' Project, Drums and Shadows (1940), 161",
     },
     race: 60,
     religion: 40,
     sliderNote: "DRAFT: Islam survives as family memory more than public identity.",
+    image: {
+      src: "https://upload.wikimedia.org/wikipedia/commons/1/12/Bilali_document.jpg",
+      alt: "Page of Bilali Muhammad's Arabic manuscript",
+      caption: "A page of Bilali Muhammad's Arabic manuscript, written on Sapelo Island in the 1800s.",
+      credit: "Bilali Muhammad. Public domain, via Wikimedia Commons",
+      link: "https://commons.wikimedia.org/wiki/File:Bilali_document.jpg",
+    },
     mapPoints: ["sapelo"],
   },
   {
@@ -69,6 +90,13 @@ const ERAS = [
     religion: 50,
     sliderNote:
       "DRAFT: Race and religion fused into one identity: being Black and being Muslim were presented as the same thing.",
+    image: {
+      src: "https://upload.wikimedia.org/wikipedia/commons/4/4b/Circle_Seven_Koran%2C_front_page.jpg",
+      alt: "Front page of the Moorish Science Temple's Holy Koran",
+      caption: "Front page of the Holy Koran of the Moorish Science Temple of America (1927), the movement's own scripture.",
+      credit: "Noble Drew Ali, 1927. Public domain, via Wikimedia Commons",
+      link: "https://commons.wikimedia.org/wiki/File:Circle_Seven_Koran,_front_page.jpg",
+    },
     mapPoints: ["detroit", "chicago", "harlem"],
   },
   {
@@ -80,13 +108,20 @@ const ERAS = [
       "A month after leaving the Nation of Islam, Malcolm X separated his faith from his politics. Soon after, his Hajj to Mecca, and the racial diversity he saw there, changed his views on separatism.",
     citation: "Malcolm X 1964; Ellis and Smith 2010, 1",
     quote: {
-      text: "DRAFT: Confirm exact wording in Ellis & Smith: Islam is “my personal business,” while his “political, economic and social philosophy is black nationalism.”",
+      text: "Islam is my religion, but I believe my religion is my personal business.",
       source: "Malcolm X, “The Ballot or the Bullet,” Detroit, April 12, 1964",
     },
     race: 70,
     religion: 30,
     sliderNote:
-      "DRAFT: The turning point. Faith becomes private and race becomes the political identity.",
+      "DRAFT: The turning point. Faith becomes private and race becomes the political identity. In the same speech: \u201cThey don\u2019t attack me because I\u2019m a Muslim; they attack me \u2019cause I\u2019m black.\u201d",
+    image: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/King_Solomon_Missionary_Baptist_Church_Auditorium.jpg/960px-King_Solomon_Missionary_Baptist_Church_Auditorium.jpg",
+      alt: "Interior of King Solomon Missionary Baptist Church in Detroit",
+      caption: "The auditorium of King Solomon Baptist Church in Detroit, where Malcolm X gave \u201cThe Ballot or the Bullet\u201d (photo 2015).",
+      credit: "Andrew Jameson, CC BY-SA 4.0, via Wikimedia Commons",
+      link: "https://commons.wikimedia.org/wiki/File:King_Solomon_Missionary_Baptist_Church_Auditorium.jpg",
+    },
     mapPoints: ["detroit"],
   },
   {
@@ -116,7 +151,20 @@ const ERAS = [
     religion: 50,
     sliderNote:
       "DRAFT: Both identities at once, and fully at home in neither community.",
-    mapPoints: ["atlanta", "texas"],
+    stats: [
+      { value: "20%", label: "of U.S. Muslims are Black" },
+      { value: "49%", label: "of Black Muslims are converts" },
+      { value: "92%", label: "say there is a lot of discrimination against Black people" },
+    ],
+    statsSource: "Pew Research Center 2017 survey (Mohamed and Diamant 2019)",
+    image: {
+      src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Masjid_Omar_Ibn_Sayyid_%2839466703450%29_%28cropped%29.jpg/960px-Masjid_Omar_Ibn_Sayyid_%2839466703450%29_%28cropped%29.jpg",
+      alt: "Sign for Masjid Omar Ibn Sayyid in Fayetteville, North Carolina",
+      caption: "Masjid Omar Ibn Sayyid in Fayetteville, N.C., named for Omar ibn Said, who spent his later life there.",
+      credit: "Gerry Dincher, 2018, CC BY-SA 2.0, via Wikimedia Commons",
+      link: "https://commons.wikimedia.org/wiki/File:Masjid_Omar_Ibn_Sayyid_(39466703450)_(cropped).jpg",
+    },
+    mapPoints: ["fayetteville", "atlanta", "texas"],
   },
 ];
 
@@ -127,6 +175,7 @@ const PLACES = {
   detroit: { name: "Detroit, MI", lat: 42.33, lng: -83.05 },
   chicago: { name: "Chicago, IL", lat: 41.88, lng: -87.63 },
   harlem: { name: "Harlem, NY", lat: 40.81, lng: -73.95 },
+  fayetteville: { name: "Fayetteville, NC", lat: 35.05, lng: -78.88 },
   atlanta: { name: "Atlanta, GA (DRAFT: needs a source)", lat: 33.75, lng: -84.39 },
   texas: { name: "Texas (DRAFT: needs a source)", lat: 29.76, lng: -95.37 },
 };
