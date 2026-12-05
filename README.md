@@ -9,11 +9,18 @@ By Maryam Zoweil, for Intro to African American History (UT Austin, Fall 2026).
 | File | What it does |
 |---|---|
 | `index.html` | The page layout: thesis, timeline, course connections, sources |
-| `data/eras.js` | **All the timeline text.** Edit this file to change cards, quotes, slider values and map points |
+| `data/eras.js` | **All the content.** Each era's text, quote, image, the two identity bars (with the evidence behind each), and its map places and routes |
 | `css/style.css` | Colors, fonts and layout |
-| `js/main.js` | Builds the cards and moves the map and slider as you scroll |
+| `js/main.js` | Builds the cards and moves the map and bars as you scroll |
 
-Anything starting with `DRAFT` is highlighted yellow on the site and still needs checking.
+## The two bars
+
+Each era has two values from 0 (race) to 100 (religion):
+
+- `identity.self`: how the community presented itself
+- `identity.outside`: how outsiders treated it
+
+Every value has a `note` and a `cite`. Change a number only if you can point to evidence for the new position.
 
 ## Editing on GitHub
 
