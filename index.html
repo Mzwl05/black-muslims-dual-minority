@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Black and Muslim: A Dual Minority</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- HERO: the thesis goes first, so readers know the argument up front -->
+  <header class="hero">
+    <p class="eyebrow">An un-essay for Intro to African American History</p>
+    <h1>Black and Muslim</h1>
+    <p class="subtitle">Three centuries of a dual minority, from the Georgia coast to today</p>
+    <p class="thesis">
+      Being Black and Muslim in America has always meant balancing two identities:
+      Black in a majority-white country, and Muslim in a mostly Christian Black community
+      and a mostly immigrant Muslim one. The balance between those identities has shifted
+      with each era, and following the shift tells us something about both.
+    </p>
+    <a class="scroll-cue" href="#timeline">Scroll to begin ↓</a>
+  </header>
+
+  <!-- TIMELINE: cards scroll on the left; map + slider stay pinned on the right -->
+  <main id="timeline" class="story">
+    <div class="cards" id="cards"><!-- filled in by js/main.js --></div>
+
+    <aside class="sticky-panel">
+      <div class="panel-inner">
+        <div id="map" class="map" aria-label="Map of where the community's center was in this era"></div>
+
+        <div class="balance">
+          <div class="balance-labels">
+            <span>Race</span>
+            <span id="era-label" class="era-label"></span>
+            <span>Religion</span>
+          </div>
+          <div class="balance-track" role="img" aria-label="Balance between racial and religious identity">
+            <div class="balance-fill" id="balance-fill"></div>
+            <div class="balance-marker" id="balance-marker"></div>
+          </div>
+          <p class="balance-note" id="balance-note"></p>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- COURSE CONNECTIONS: ties the project to the class's themes (rubric) -->
+  <section class="connections" id="connections">
+    <h2>How this connects to the course</h2>
+    <div class="connection-grid" id="connection-grid"><!-- filled in by js/main.js --></div>
+  </section>
+
+  <!-- SOURCES -->
+  <section class="sources" id="sources">
+    <h2>Sources</h2>
+    <ol>
+      <li>Curtis, Edward E., IV. <em>Muslims in America: A Short History</em>. New York: Oxford University Press, 2009.</li>
+      <li>Malcolm X. &ldquo;The Ballot or the Bullet.&rdquo; Speech, Detroit, April 12, 1964. In <em>Say It Loud: Great Speeches on Civil Rights and African American Identity</em>, edited by Catherine Ellis and Stephen Smith, 1&ndash;18. New York: The New Press, 2010.</li>
+      <li>Mohamed, Besheer, and Jeff Diamant. &ldquo;Black Muslims Account for a Fifth of All U.S. Muslims, and About Half Are Converts to Islam.&rdquo; Pew Research Center, January 17, 2019.</li>
+      <li>Rhude, Kristofer. &ldquo;African American Muslims.&rdquo; Religious Literacy Project, Harvard Divinity School, 2018.</li>
+      <li>Said, Omar ibn. <em>The Life of Omar ibn Said</em>. Manuscript, 1831. Library of Congress.</li>
+    </ol>
+  </section>
+
+  <footer class="footer">
+    <p><strong>How this was made.</strong> Research, argument and fact-checking by Maryam Zoweil. The site was built with help from AI coding tools (Claude), with approval from the instructor.</p>
+  </footer>
+
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script src="data/eras.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
