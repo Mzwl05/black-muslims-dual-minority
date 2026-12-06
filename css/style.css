@@ -25,7 +25,7 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.15; }
 
 /* ---------- Hero ---------- */
 .hero {
-  min-height: 92vh;
+  min-height: 80vh;
   max-width: 820px;
   margin: 0 auto;
   padding: 12vh 24px 48px;
@@ -223,7 +223,16 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.15; }
 .reading .dot { margin-right: 6px; vertical-align: middle; }
 .gap-text { font-style: italic; color: var(--muted); }
 
-.method { max-width: 900px; margin: 0 auto; padding: 40px 24px 0; }
+.method { max-width: 820px; margin: 0 auto; padding: 20px 24px 40px; }
+.method .preview {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--religion);
+  border-radius: 8px;
+  padding: 14px 18px;
+}
+.method .preview a { color: var(--religion); font-weight: 600; }
+.section-intro { color: var(--muted); margin-top: -8px; }
 .method h2 { font-size: 2rem; }
 
 /* ---------- Connections, sources, footer ---------- */

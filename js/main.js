@@ -29,7 +29,7 @@ ERAS.forEach((era) => {
   const id = era.identity;
   const reading = `
     <div class="reading">
-      <h4>How I read the bars for this era</h4>
+      <h4>Why I placed the bars here</h4>
       <p><span class="dot self"></span><strong>How they presented themselves:</strong> ${id.self.note} <span class="cite">(${id.self.cite})</span></p>
       <p><span class="dot outside"></span><strong>How outsiders treated them:</strong> ${id.outside.note} <span class="cite">(${id.outside.cite})</span></p>
       <p class="gap-text">${id.gap}</p>

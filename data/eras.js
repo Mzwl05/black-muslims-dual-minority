@@ -23,21 +23,21 @@ const ERAS = [
     title: "Muslims on the Slave Ships",
     region: "West Africa → Georgia & South Carolina coast",
     summary:
-      "Islam came to Black America in chains. An estimated 15–20% of enslaved Africans were Muslim. Many were literate, and some had studied in Timbuktu and Djenne or memorized the entire Qur'an. Omar ibn Said came from Futa Toro in northern Senegal, where he studied the Qur'an for more than two decades. Bilali Muhammad came from Futa Jalon in Guinea, by way of the Bahamas.",
+      "Islam came to America on the slave ships. Historians estimate that 15–20% of enslaved Africans were Muslim. Many could read and write, and some had studied in Timbuktu and Djenne or memorized the whole Qur'an. Omar ibn Said grew up in Futa Toro, in what is now northern Senegal, and studied the Qur'an for more than 20 years. Bilali Muhammad came from Futa Jalon in Guinea and was taken to the Bahamas before he ended up in Georgia.",
     citation: "Rhude 2018; Curtis 2009, chap. 1",
     quote: null,
     identity: {
       self: {
         value: 85,
-        note: "They arrived as Muslim scholars and as members of specific peoples, like the Fulbe. “Black” was not yet how they understood themselves.",
+        note: "They arrived as Muslims and as Fulbe and other West African peoples. I don't think “Black” was how they saw themselves yet.",
         cite: "Rhude 2018; Curtis 2009, chap. 1",
       },
       outside: {
         value: 30,
-        note: "Slaveholders studied their ethnic identities in order to “use and control them” and often stripped their Islamic names. Faith was something to erase.",
+        note: "Slaveholders tried to learn their ethnic backgrounds so they could “use and control them.” Many also took away their Islamic names.",
         cite: "Curtis 2009, chap. 1; Rhude 2018",
       },
-      gap: "Wide gap. They saw themselves through faith and learning; their enslavers saw a labor force to sort and control.",
+      gap: "This is the widest gap on the timeline. They saw themselves through their faith. Their enslavers saw workers to sort and control.",
     },
     image: {
       src: WIKI + "7/7e/1771_Bonne_Map_of_the_Guinea_Coast_of_West_Africa_and_the_Cape_Verde_Islands_-_Geographicus_-_Guinea-bonne-1771.jpg/960px-1771_Bonne_Map_of_the_Guinea_Coast_of_West_Africa_and_the_Cape_Verde_Islands_-_Geographicus_-_Guinea-bonne-1771.jpg",
@@ -63,7 +63,7 @@ const ERAS = [
     title: "Faith in Hiding",
     region: "Charleston, Fayetteville & the Georgia Sea Islands",
     summary:
-      "Omar ibn Said attended church and was presented as a Christian convert, but in 1831 he wrote his autobiography in Arabic, invoking God and quoting a chapter of the Qur'an. Historian Edward Curtis calls it a document “full of dissimulation.” On Sapelo Island, Bilali Muhammad kept an Arabic manuscript drawn from West African Islamic law, and a white visitor in the 1850s noted that his family “worshipped Mahomet.”",
+      "Omar ibn Said went to church and was known as a Christian convert. But in 1831 he wrote his life story in Arabic, opening with God's name and quoting the Qur'an. The historian Edward Curtis calls it a document “full of dissimulation,” meaning Omar was hiding what he really believed. On Sapelo Island, Bilali Muhammad kept an Arabic manuscript based on West African Islamic law. A white woman who met his children in the 1850s wrote that the family “worshipped Mahomet.”",
     citation: "Said 1831; Curtis 2009, chap. 1",
     quote: {
       text: "Before I came to the Christian country, my religion was/is the religion of Mohammad.",
@@ -72,20 +72,20 @@ const ERAS = [
     identity: {
       self: {
         value: 40,
-        note: "Islam was kept but hidden. Omar outwardly converted while writing Qur'anic verses; it would have been dangerous for him to say he was still Muslim.",
+        note: "Islam was kept, but in secret. Omar converted on the outside while still writing out Qur'an verses. Saying openly that he was still Muslim would have been dangerous.",
         cite: "Curtis 2009, chap. 1",
       },
       outside: {
         value: 70,
-        note: "White writers made Omar's religion the story, celebrating him as “an Arabian prince who had come to embrace Christianity.” A judge who learned he was Muslim tried to convert him.",
+        note: "White writers made Omar's religion the headline. They called him “an Arabian prince who had come to embrace Christianity.” When a judge found out Omar was Muslim, he tried to convert him.",
         cite: "Curtis 2009, chap. 1",
       },
-      gap: "The bars cross. Omar hid his faith, while white Americans put a staged conversion, and a non-Black “Arabian” label, at the center.",
+      gap: "Here the bars cross. Omar hid his faith, but white Americans focused on it anyway. They also labeled him “Arabian” instead of African.",
     },
     image: {
       src: WIKI + "c/cf/Surat_al_Mulk_bu_Omar_bin_Said_%281770-1864%29.jpg/960px-Surat_al_Mulk_bu_Omar_bin_Said_%281770-1864%29.jpg",
       alt: "Page of Arabic handwriting by Omar ibn Said",
-      caption: "Surat al-Mulk (“Dominion”), the Qur'an chapter Omar quoted in his autobiography, in his own hand. Curtis notes it can be read as antislavery: dominion belongs to God, not to men.",
+      caption: "Surat al-Mulk (“Dominion”), the Qur'an chapter Omar quoted in his autobiography, written in his own hand. Curtis points out that it can be read as antislavery, since it says dominion belongs to God.",
       credit: "Omar ibn Said, before 1864. Public domain, via Wikimedia Commons",
       link: "https://commons.wikimedia.org/wiki/File:Surat_al_Mulk_bu_Omar_bin_Said_(1770-1864).jpg",
     },
@@ -105,7 +105,7 @@ const ERAS = [
     title: "Remembered Prayers",
     region: "Georgia Sea Islands",
     summary:
-      "By the end of the 1800s, open Muslim practice in Georgia had largely vanished; the descendants of enslaved Muslims embraced Christianity. But in the 1930s, WPA interviewers on Sapelo Island found that Bilali's great-granddaughter still remembered exactly how he prayed.",
+      "By the end of the 1800s, Islam in Georgia had mostly disappeared. The children and grandchildren of enslaved Muslims became Christian. But when WPA interviewers visited Sapelo Island in the 1930s, Bilali's great-granddaughter could still describe how he prayed.",
     citation: "New Georgia Encyclopedia; Georgia Writers' Project 1940",
     quote: {
       text: "Belali he pull bead an he say, ‘Belambi, Hakabara, Mahamadu.’ Phoebe she say, ‘Ameen, Ameen.’",
@@ -114,15 +114,15 @@ const ERAS = [
     identity: {
       self: {
         value: 20,
-        note: "Islam survived as family memory, not public identity. Most descendants were Christian.",
+        note: "Islam lived on as a family memory, not as something people practiced in public. Most descendants were Christian.",
         cite: "New Georgia Encyclopedia; Georgia Writers' Project 1940",
       },
       outside: {
         value: 10,
-        note: "Under Jim Crow, race was the only thing outsiders saw. Even the WPA researchers framed these memories as African “survivals,” not as Islam: the book's subtitle is “Survival Studies among the Georgia Coastal Negroes.”",
+        note: "Under Jim Crow, outsiders only saw race. Even the WPA researchers treated these memories as African “survivals” instead of Islam. The book's subtitle is “Survival Studies among the Georgia Coastal Negroes.”",
         cite: "New Georgia Encyclopedia; Georgia Writers' Project 1940",
       },
-      gap: "Small gap. Both bars point to race. Islam was nearly invisible, inside and out.",
+      gap: "Both bars lean toward race. Islam was almost invisible, inside and outside the community.",
     },
     image: {
       src: "https://upload.wikimedia.org/wikipedia/commons/1/12/Bilali_document.jpg",
@@ -144,21 +144,21 @@ const ERAS = [
     title: "Islam Returns in the North",
     region: "Detroit, Chicago, Philadelphia & New York",
     summary:
-      "In northern cities, Black migrants from the South found Islam in new forms. Noble Drew Ali founded the Moorish Science Temple in 1913, teaching that Black Americans were “Asiatic” people whose true religion was Islam. Ahmadiyya missionaries arrived in 1920. In 1930, W.D. Fard founded the Nation of Islam in Detroit; Elijah Poole, a migrant from Georgia, became its leader as Elijah Muhammad, leading it from Chicago.",
+      "As Black Southerners moved north, Islam came back in new forms. Noble Drew Ali founded the Moorish Science Temple in 1913. He taught that Black Americans were “Asiatic” people whose real religion was Islam. Ahmadiyya missionaries arrived in 1920. In 1930, W.D. Fard started the Nation of Islam in Detroit. Elijah Poole, who had moved north from Georgia, took over as Elijah Muhammad and led the group from Chicago.",
     citation: "Rhude 2018; Curtis 2009, chap. 2 and chronology; New Georgia Encyclopedia",
     quote: null,
     identity: {
       self: {
         value: 55,
-        note: "Race and religion fused. These movements taught that Islam was the original religion of Black people, so claiming one meant claiming the other.",
+        note: "Race and religion merged into one identity. These groups taught that Islam was the original religion of Black people, so claiming one meant claiming the other.",
         cite: "Rhude 2018; Curtis 2009, chap. 2",
       },
       outside: {
         value: 20,
-        note: "The FBI watched these groups for decades. J. Edgar Hoover feared a “colored” alliance between Black Americans and Japan, and Elijah Muhammad was sent to federal prison in 1943 for failing to enlist.",
+        note: "The FBI watched these groups for decades. J. Edgar Hoover worried about a “colored” alliance between Black Americans and Japan. In 1943, Elijah Muhammad went to federal prison for not enlisting.",
         cite: "Curtis 2009, chap. 2; Rhude 2018",
       },
-      gap: "Wide gap. Members built a religious identity; the government read it as a racial and political threat.",
+      gap: "Another wide gap. Members saw a religious community. The government saw a racial and political threat.",
     },
     image: {
       src: "https://upload.wikimedia.org/wikipedia/commons/4/4b/Circle_Seven_Koran%2C_front_page.jpg",
@@ -185,7 +185,7 @@ const ERAS = [
     title: "Malcolm X Splits the Two",
     region: "Detroit → Mecca",
     summary:
-      "Malcolm X rose through the Nation of Islam to lead its temple in Harlem. In 1964 he broke with Elijah Muhammad, and in Detroit that April he separated his faith from his politics. That same year he made the hajj to Mecca, and the racial diversity he saw there changed his views on separatism.",
+      "Malcolm X rose through the Nation of Islam and led its temple in Harlem. In 1964, he broke with Elijah Muhammad. That April in Detroit, he separated his faith from his politics. Later that year he went on Hajj to Mecca, and the racial diversity he saw there changed his views on separatism.",
     citation: "Curtis 2009, chap. 2 and chronology; Malcolm X 1964",
     quote: {
       text: "Islam is my religion, but I believe my religion is my personal business.",
@@ -194,15 +194,15 @@ const ERAS = [
     identity: {
       self: {
         value: 25,
-        note: "Malcolm called Islam “my personal business” and made Black nationalism his public, political identity.",
+        note: "Malcolm called Islam his “personal business.” Black nationalism became his public identity.",
         cite: "Malcolm X 1964",
       },
       outside: {
         value: 12,
-        note: "In the same speech: “They don’t attack me because I’m a Muslim; they attack me ’cause I’m black.”",
+        note: "He said it himself in the same speech: “They don’t attack me because I’m a Muslim; they attack me ’cause I’m black.”",
         cite: "Malcolm X 1964",
       },
-      gap: "Almost no gap, and that is Malcolm's point. He led with race because race was what he was attacked for.",
+      gap: "There's almost no gap here. Malcolm put race first because race was why he was attacked.",
     },
     image: {
       src: WIKI + "2/27/King_Solomon_Missionary_Baptist_Church_Auditorium.jpg/960px-King_Solomon_Missionary_Baptist_Church_Auditorium.jpg",
@@ -226,21 +226,21 @@ const ERAS = [
     title: "Toward Sunni Islam",
     region: "Chicago → Houston & Atlanta",
     summary:
-      "When Elijah Muhammad died in 1975, his son W.D. Mohammed took over. He rejected the teaching that white people were devils, aligned the movement with Sunni Islam, put the American flag in its mosques, and renamed it the World Community of al-Islam in the West. Local temples followed, including in the South: in 1976, Houston's “Muhammad's Temple of Islam” became “Muhammad's Mosque,” and Atlanta's former NOI temple became a Sunni-oriented mosque.",
+      "When Elijah Muhammad died in 1975, his son W.D. Mohammed took over. He threw out the teaching that white people were devils, moved the group toward Sunni Islam, put the American flag in its mosques and renamed it the World Community of al-Islam in the West. Local temples followed, including in the South. In 1976, Houston's “Muhammad's Temple of Islam” became “Muhammad's Mosque.” Atlanta's former NOI temple also became a Sunni-leaning mosque in the 1970s.",
     citation: "Curtis 2009, chap. 4; Sharma and Carey 2022; New Georgia Encyclopedia",
     quote: null,
     identity: {
       self: {
         value: 80,
-        note: "Religion moves to the front: Sunni practice, Arabic titles like “Imam,” and temples renamed as mosques.",
+        note: "Religion moved to the front. Temples became mosques, ministers became imams, and the group followed Sunni practice.",
         cite: "Curtis 2009, chap. 4; Sharma and Carey 2022",
       },
       outside: {
         value: 60,
-        note: "The evidence here is thin. W.D. Mohammed won a federal government contract, which suggests it was no longer treated as a racial threat. The reforms also moved it closer to other Muslims, who had considered the NOI heretical.",
+        note: "I found the least evidence for this bar. W.D. Mohammed won a contract with the federal government, which suggests the group wasn't seen as a racial threat anymore. The changes also brought it closer to other Muslims, who had seen the NOI as heretical.",
         cite: "Curtis 2009, chap. 4; Sharma and Carey 2022",
       },
-      gap: "The community turned sharply toward religion. Outsiders' view is the least documented of any era, so this setting is the most tentative.",
+      gap: "The community clearly turned toward religion. How outsiders saw it is less clear, so this is the bar I'm least sure about.",
     },
     map: {
       points: [
@@ -257,21 +257,21 @@ const ERAS = [
     title: "A Dual Minority",
     region: "Concentrated in the Northeast; remembered in the South",
     summary:
-      "Black Muslims are about a fifth of U.S. Muslims, and about half are converts. About half identify as Sunni, and only 2% with the Nation of Islam. Most (69%) were born in the U.S., compared with 36% of other Muslims, so they are a native-born minority in a mostly immigrant faith. And they are more likely than Black Christians to live in the Northeast, so the community's center did not simply return south.",
+      "Black Muslims are about a fifth of U.S. Muslims, and about half are converts. About half say they're Sunni, and only 2% identify with the Nation of Islam. Most (69%) were born in the U.S., compared with 36% of other Muslims. That makes them a native-born minority in a mostly immigrant faith. They're also more likely than Black Christians to live in the Northeast, so the community didn't simply move back south.",
     citation: "Mohamed and Diamant 2019; Rhude 2018",
     quote: null,
     identity: {
       self: {
         value: 55,
-        note: "Strongly both: 55% pray all five daily prayers (vs. 39% of other Muslims), and 79% say the U.S. still needs changes to give Black people equal rights.",
+        note: "They hold onto both identities strongly. 55% pray all five daily prayers, compared with 39% of other Muslims. And 79% say the U.S. still needs to make changes so Black people have equal rights.",
         cite: "Mohamed and Diamant 2019",
       },
       outside: {
         value: 50,
-        note: "Targeted as both. 92% say there is a lot of discrimination against Black people, and when Keith Ellison was elected to Congress in 2006, opponents called him a foreigner who “undermines American civilization.”",
+        note: "They're targeted for both. 92% say there's a lot of discrimination against Black people. When Keith Ellison was elected to Congress in 2006, opponents called him a foreigner who “undermines American civilization.”",
         cite: "Mohamed and Diamant 2019; Rhude 2018",
       },
-      gap: "Both bars sit near the middle, but not because the identities blended, as in the 1930s. Black Muslims are strongly both, and are targeted as both.",
+      gap: "Both bars are near the middle again, but it means something different than it did in the 1930s. Back then, race and religion were merged. Today, Black Muslims are fully both, and they're targeted as both.",
     },
     stats: [
       { value: "20%", label: "of U.S. Muslims are Black" },
@@ -325,31 +325,31 @@ const CONNECTIONS = [
   {
     theme: "Hearing silence in the archive",
     week: "Week 2: From Africa to America",
-    text: "Most enslaved Muslims left no record. Omar ibn Said's Arabic autobiography and Bilali's descendants' memories are rare exceptions, and the gaps around them are part of the story.",
+    text: "Most enslaved Muslims didn't leave records. Omar's autobiography and the memories of Bilali's family are rare exceptions. What's missing is part of the story too.",
   },
   {
     theme: "Becoming African American",
     week: "Week 2: From Africa to America",
-    text: "Enslaved Africans came from many peoples and faiths, Islam among them. Slavery pressed those identities into a single racial one, and Muslim identity was one of the first things it tried to erase.",
+    text: "Enslaved Africans came from many peoples and faiths, including Islam. Slavery pushed all of those identities into one racial category. Muslim identity was one of the first things it tried to erase.",
   },
   {
     theme: "Everyday resistance",
     week: "Week 5: Slavery, Resistance, Abolition and Freedom",
-    text: "Keeping a prayer, a name or an Arabic text alive under slavery was a quiet form of resistance, like the everyday resistance we studied in Week 5.",
+    text: "Keeping a prayer, a name or an Arabic text alive under slavery was a quiet kind of resistance, like the everyday resistance we read about in Week 5.",
   },
   {
     theme: "The Great Migration and the New Negro",
     week: "Week 8: Black Life and Jim Crow",
-    text: "Elijah Poole left Georgia and James Lomax left South Carolina in the Great Migration. The Moorish Science Temple and the Nation of Islam grew in the same northern cities, out of the same search for a new identity.",
+    text: "Elijah Poole left Georgia and James Lomax left South Carolina during the Great Migration. The Moorish Science Temple and the Nation of Islam grew in the same northern cities, as migrants looked for a new identity.",
   },
   {
     theme: "Civil rights and Black Power",
     week: "Weeks 12–13",
-    text: "Malcolm X's “The Ballot or the Bullet” (a course reading) is the timeline's turning point: the moment a Black Muslim leader separated his faith from his politics.",
+    text: "We read Malcolm X's “The Ballot or the Bullet” in Week 12, and it's the turning point of my timeline. It's the moment a major Black Muslim leader split his faith from his politics.",
   },
   {
     theme: "Memory and who tells history",
     week: "Week 7 & Week 16",
-    text: "Black Muslims are often left out of both the Black church story and the immigrant Muslim story. A mosque named for Omar ibn Said in Fayetteville shows one community choosing to remember.",
+    text: "Black Muslims often get left out of both the Black church story and the immigrant Muslim story. The mosque named after Omar ibn Said in Fayetteville shows a community choosing to remember him.",
   },
 ];
