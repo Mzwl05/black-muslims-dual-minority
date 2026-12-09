@@ -109,7 +109,7 @@ const ERAS = [
     citation: "New Georgia Encyclopedia; Georgia Writers' Project 1940",
     quote: {
       text: "Belali he pull bead an he say, ‘Belambi, Hakabara, Mahamadu.’ Phoebe she say, ‘Ameen, Ameen.’",
-      source: "Katie Brown, Bilali's great-granddaughter, interviewed on Sapelo Island in the 1930s. Georgia Writers' Project, Drums and Shadows (1940), 161",
+      source: "Katie Brown, Bilali's great-granddaughter, interviewed on Sapelo Island in the 1930s. Georgia Writers' Project, Drums and Shadows (1940), 154",
     },
     identity: {
       self: {
@@ -119,7 +119,7 @@ const ERAS = [
       },
       outside: {
         value: 10,
-        note: "Under Jim Crow, outsiders only saw race. Even the WPA researchers treated these memories as African “survivals” instead of Islam. The book's subtitle is “Survival Studies among the Georgia Coastal Negroes.”",
+        note: "Under Jim Crow, outsiders mostly saw race. The WPA writers did call Bilali a “Mohammedan,” but they grouped his family's prayers with other African “survival elements,” and the book's subtitle is “Survival Studies among the Georgia Coastal Negroes.”",
         cite: "New Georgia Encyclopedia; Georgia Writers' Project 1940",
       },
       gap: "Both bars lean toward race. Islam was hard to see, both inside and outside the community.",
@@ -199,7 +199,7 @@ const ERAS = [
       },
       outside: {
         value: 12,
-        note: "He said it himself in the same speech: “They don’t attack me because I’m a Muslim; they attack me ’cause I’m black.”",
+        note: "He said it himself in the same speech: “They don’t attack me because I’m a Muslim. They attack me ’cause I’m black.”",
         cite: "Malcolm X 1964",
       },
       gap: "There's almost no gap here. Malcolm put race first because race was why he was attacked.",
